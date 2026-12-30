@@ -9,8 +9,8 @@
   --hue-3: +5;   --saturation-3: -70;  --brightness-3: +20;   --position-3: 50;
   --hue-4: +150;      --saturation-4: -98;   --brightness-4: +36 ;   --position-4: 80;
   --icons: 396px;
-  --watercolor: 0.5;        
-  --watercolor-bottom: 0.15; 
+  --watercolor: 0.4;        
+  --watercolor-bottom: 0.0; 
 
   --black: #0d1211;          /* the black part of the page + the blobby edge */
   --text: #bebec3;
