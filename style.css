@@ -1,259 +1,300 @@
-.center {
+/* ============================================================================
+   COLOURS
+   ========================================================================= */
+:root {
+
+  /* The gradient background */
+  --color: #F7B400;
+  --hue-2: -2.5;   --saturation-2: -25;  --brightness-2: +30;   --position-2: 20;
+  --hue-3: +5;   --saturation-3: -70;  --brightness-3: +20;   --position-3: 50;
+  --hue-4: +150;      --saturation-4: -98;   --brightness-4: +36 ;   --position-4: 80;
+  --icons: 396px;
+
+  --black: #0d1211;          /* the black part of the page + the blobby edge */
+  --text: #bebec3;
+  --link: #47bcd6;
+  --link-hover: #f0f078;
+}
+
+/* Gradient calculation */
+:root {
+  --s2: clamp(0, 1 - w / (100 - b) + var(--saturation-2) / 100, 1);
+  --v2: clamp(0, 100 - b + var(--brightness-2), 100);
+  --color-2: hwb(from var(--color) calc(h + var(--hue-2)) calc((1 - var(--s2)) * var(--v2)) calc(100 - var(--v2)));
+  --s3: clamp(0, 1 - w / (100 - b) + var(--saturation-3) / 100, 1);
+  --v3: clamp(0, 100 - b + var(--brightness-3), 100);
+  --color-3: hwb(from var(--color) calc(h + var(--hue-3)) calc((1 - var(--s3)) * var(--v3)) calc(100 - var(--v3)));
+  --s4: clamp(0, 1 - w / (100 - b) + var(--saturation-4) / 100, 1);
+  --v4: clamp(0, 100 - b + var(--brightness-4), 100);
+  --color-4: hwb(from var(--color) calc(h + var(--hue-4)) calc((1 - var(--s4)) * var(--v4)) calc(100 - var(--v4)));
+  --gradient: linear-gradient(to bottom in srgb,
+    var(--color) 0%,
+    var(--color-2) calc((100% - var(--icons)) / 100 * var(--position-2)),
+    var(--color-3) calc((100% - var(--icons)) / 100 * var(--position-3)),
+    var(--color-4) calc((100% - var(--icons)) / 100 * var(--position-4)));
+}
+@supports not (background: linear-gradient(in srgb, hwb(from red h w b), red)) {   /* older browsers */
+  :root { --gradient: linear-gradient(to bottom, var(--color), white 60%); }
+}
+
+/* ============================================================================
+   BASICS
+   ========================================================================= */
+* { box-sizing: border-box; }
+
+body {
   margin: 0;
-  position: absolute;
-  left: 50%;
-  -ms-transform: translate(-50%, 0%);
-  transform: translate(-50%, 0%);
-  font-family: 'Roboto Slab', serif;
-  font-size: 16px;
+  background: var(--black);
+  color: var(--text);
+  font: 18px/1.5 'Shippori Antique B1', sans-serif;
 }
 
+a { color: var(--link); }
+a:hover { color: var(--link-hover); }
+a:active { color: #ccc; }
 
-
-h2 {
-	font-size: 46px;
-	color: white;
-	font-family: 'Shippori Antique B1', sans-serif;
-}
-
-p {
-	font-size: 28px;
-}
-
-
-.white_container {
-	background: linear-gradient(
-	  to bottom,
-	  #f7ab00 0%,
-	  #ffdc7a 30%,
-	  #fff0c4 50%,
-	  #ffffff 80%
-	);
-
-	background-clip: content-box;
-	background-origin: content-box;
-	margin: -8px;
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 18px;
-	
-	color: #414534;
-
-	text-align: center;
-}
-
-.newsletter {
-    max-width: 480px;
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 16px;
-	text-align: center;
-	color: #525645;
-    margin: 0px auto;
-    background-clip: content-box;
-	background-origin: content-box;
-}
-
-
-.noBorder{
-	margin: -8px;
-}
-
-.black_container {
-	background-image: linear-gradient(
-	to bottom, 
-	#0d1211 0%, 
-	#0d1211 97%,
-	black 100%);
-	
-	margin-top: -80px;
-	background-origin: content-box;
-	background-clip: content-box;
-	margin-left: -8px;
-	margin-right: -8px;
-	margin-bottom: -8px;
-	
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 16px;
-	color: rgba(190,190,195,255);
-	
-}
-
-.frame
-{
-	width: 100%;
-	max-width: 640px;
-	margin: 0 auto;
-	text-align: left;
-	
-}
-
-.game-title{
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 28px;
-	color: rgba(250,250,250,255);
-	text-align: center;
-}
-
-.game-release{
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 18px;
-	color: rgba(150,150,150,255);
-	padding-bottom: 12px;
-	text-align: center;
-}
-
-.game-description{
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 18px;
-	width: 100%;
-	max-width: 640px;
-	margin: 0 auto;
-	color: rgba(190,190,195,255);
-	padding-bottom: 12px;
-	text-align: left;
-}
-
-.game-links{
-	font-family: 'Shippori Antique B1', sans-serif;
-	font-size: 18px;
-	color: rgba(250,250,250,255);
-	text-align: left;
-}
-
-
-.footer {
-	text-align: center;
-	font-size: 12px;
-	font-family: 'Shippori Antique B1', sans-serif;
-	color: white;
-}
-
-
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+:lang(ko) { word-break: keep-all; }
 
 hr {
-    display: block;
-    height: 1px;
-    border: 0;
-    border-top: 1px solid #ccc;
-    margin: 1em 0;
-    padding: 0;
+  margin: 40px 0;
+  border: 0;
+  border-top: 1px solid #ccc;
 }
 
-sep {
-    display: block;
-    height: 1px;
-    border: 0;
-    border-top: 1px solid #ccc;
-    margin: 1em 0;
-    padding: 0;
-}
-
-
-.recognition {
-  width: 100%;
-  max-width: 640px;
-  margin: 0 auto;
-  text-align: left;
-  font-size: 18px;
-  line-height: 1.5;
-  padding: 0 20px;
-}
-
-.recognition h1 {
-  font-size: 46px;
-  margin-bottom: 10px;
-}
-
-.recognition h2 {
-  font-size: 24px;
-  margin-bottom: 10px;
-}
-
-.recognition h3 {
-  font-size: 24px;
-  margin-top: 15px;
-  margin-bottom: 5px;
-}
-
-.recognition ul {
-  list-style-type: square;
-  list-style-position: inside;
-  text-align: left;
-  padding-left: 0;
-  margin: 5px 0 15px 0;
-}
-
-
-.recognition strong {
-  display: block;
-  margin-top: 10px;
-  margin-bottom: 5px;
-}
-
-
-#lang-switch {
+/* ============================================================================
+   TOP
+   ========================================================================= */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--gradient);
+  color: #414534;
   text-align: center;
 }
 
-#lang-switch .lang-btn {
+.languages { padding: 32px 0 28px; }
+
+.languages button {
+  vertical-align: top;
   height: 28px;
-  line-height: 24px;
-  font-size: 14px;
-  vertical-align: middle;
-  box-sizing: border-box;
-
-  background-color: #876d31;
-  color: white;
-  border: none;
   padding: 0 10px;
-  cursor: pointer;
+  border: 0;
   border-radius: 8px;
+  background: #876d31;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+.languages button:hover { background: black; }
+
+.intro {
+  margin: 28px 16px 62px;
+  font-size: 28px;
+  line-height: 1.45;
 }
 
-
-#lang-switch .lang-btn:hover {
-  background-color: black;
+.socials img {
+  width: 32px;
+  height: 32px;
+  margin: 0 2px;
 }
 
-/* China newsletter container */
-.china-subscribe {
-    display: flex;
-    width: 100%;
-    max-width: 340px; 
-    border: 1px solid #f7cd71;
-    border-radius: 10px; 
-    overflow: hidden;
-    margin: 10px auto;
+.newsletter {
+  max-width: 480px;
+  margin: 40px auto 24px;
+  color: #525645;
+  font-size: 16px;
 }
 
-/* Email input */
-.china-subscribe input {
-    flex: 1;
-    border: none;
-    padding: 9px 10px; 
-    font-size: 16px;
-    outline: none;
-	background: #f0f0f0;
+.substack {
+  display: block;
+  width: 100%;
+  height: 150px;
+  margin-top: 14px;
+  border: 0;
+  background: white;
 }
 
-/* Subscribe button */
-.china-subscribe button {
-    background: #f7cd71;
-    color: white;
-    border: none;
-    padding: 9px 16px;
-    font-size: 14px;
-    cursor: pointer;
-
-    /* vertical divider */
-    border-left: 2px solid #f7cd71;
+.wave {
+  display: block;
+  width: 100%;
+  height: 158px;
+  margin-bottom: -38px;   /* less black above "My Games" */
+  fill: var(--black);
+  pointer-events: none;
 }
 
-.china-subscribe button:hover {
-    background: #e66800;
+/* Own newsletter form */
+.subscribe {
+  display: flex;
+  max-width: 340px;
+  margin: 14px auto 10px;
+  overflow: hidden;
+  border: 1px solid #f7cd71;
+  border-radius: 10px;
+}
+.subscribe input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 0;
+  outline: none;
+  background: #f0f0f0;
+  font-size: 16px;
+}
+.subscribe button {
+  padding: 9px 16px;
+  border: 0;
+  background: #f7cd71;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+.subscribe button:hover { background: #e66800; }
+.subscribe-message {
+  color: #666;
+  min-height: 72px;
+  margin: 6px 0 0;
 }
 
-#form_debug_message {
-    font-size: 16px;
-    margin-top: 6px;
-    color: #666;
+/* ============================================================================
+   SNAKE LOGO (js/snake.js)
+   ========================================================================= */
+.snake {
+  position: relative;
+  width: 610px;
+  max-width: 100%;
+  aspect-ratio: 610 / 363;
+  margin: 0 auto;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.snake img { display: block; width: 100%; height: auto; }
+.snake.is-live img { opacity: 0; }
+.snake.is-grabbable { cursor: grab; }
+.snake.is-grabbed, .snake.is-grabbed * { cursor: grabbing; }
+
+.snake-canvas {
+  position: absolute;
+  z-index: 2;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  max-width: none;
+  pointer-events: none;
+}
+.snake-canvas.is-wide {        /* during the intro and while the glasses are loose */
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+.snake-ring {                  /* shockwave in the intro */
+  display: none;
+  position: absolute;
+  left: -100px;
+  top: -100px;
+  width: 200px;
+  height: 200px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* ============================================================================
+   BLACK PART
+   ========================================================================= */
+section {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: 46px;
+  line-height: 1.3;
+  text-align: center;
+}
+h2.bright { color: white; }
+h2.lines {                     /* a line on both sides, they shrink on small screens */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+h2.lines::before, h2.lines::after {
+  content: '';
+  flex: 1 1 0;
+  min-width: 16px;
+  max-width: 142px;
+  border-top: 3px solid;
+}
+
+h3 {
+  margin: 20px 0 5px;
+  color: white;
+  font-size: 24px;
+}
+
+ul {
+  margin: 5px 0 15px;
+  padding: 0;
+  list-style: square inside;
+}
+
+section strong {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.game h3 {
+  margin: 0;
+  color: #fafafa;
+  font-size: 28px;
+  font-weight: normal;
+  text-align: center;
+}
+.game .release {
+  margin: 0 0 24px;
+  color: #969696;
+  text-align: center;
+}
+.game .links { color: #fafafa; }
+.game .links > a img { width: 16px; }   /* the little store icons */
+
+.video:empty { aspect-ratio: 16 / 9; background: black; }   /* while checking if YouTube works */
+.video iframe, .video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.physical { margin: 28px 0; }
+.covers {
+  display: flex;
+  gap: 10px;
+  padding: 8px 0;
+}
+.covers img { display: block; max-height: 160px; }
+
+.laurels { display: block; margin: 60px auto 24px; }
+
+footer {
+  padding: 10px 0 50px;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Phones */
+@media (max-width: 680px) {
+  section { padding: 0 20px; }
+  h2 { font-size: 32px; }
+  .intro { margin-bottom: 40px; font-size: 24px; }
+  .newsletter { padding: 0 16px; }
 }

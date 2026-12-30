@@ -1,0 +1,75 @@
+/* ============================================================================
+   SPRINGY HOVER (class="springy")
+   ========================================================================= */
+.springy {
+  --size: 1.25;
+  --bump: 0.2s;
+  --spring-back: 1.25s;
+  --turn: 2.5deg;
+  --random: 0.25;
+  --back: calc(var(--spring-back) * var(--vary-time, 1));
+  transition: scale var(--back) var(--spring-loose), rotate var(--back) var(--spring-loose);
+}
+.springy.is-springy {           /* set by js/springy.js */
+  scale: calc(1 + (var(--size) - 1) * var(--vary-size, 1));
+  transition: scale calc(var(--bump) * var(--vary-time, 1)) var(--spring-tight), rotate var(--back) var(--spring-loose);
+}
+.springy.is-turning {
+  rotate: calc(var(--turn) * var(--vary-turn, 1));
+  transition-duration: calc(var(--bump) * var(--vary-time, 1)), calc(var(--bump) * 0.3);
+  transition-timing-function: var(--spring-tight), ease-out;
+}
+.springy.is-turning:not(.is-springy) {
+  transition-duration: var(--back), calc(var(--bump) * 0.3);
+  transition-timing-function: var(--spring-loose), ease-out;
+}
+
+.languages .springy { --size: 1.1; }
+
+/* ============================================================================
+   HIT ON CLICK (class="hittable")
+   ========================================================================= */
+.hittable {
+  --hit-start: 0.92;
+  --hit-size: 0.8;
+  --hit-color: #BF7500;
+  --hit-flash: 0.08s;
+  --hit-time: 0.6s;
+  --hit-shake: 4px;
+  --hit-shake-time: 0.2s;
+}
+.hittable.is-hit { animation: hit var(--hit-time), hit-flash var(--hit-flash), hit-shake var(--hit-shake-time) linear; }   /* set by js/springy.js */
+@keyframes hit {
+  0% { transform: scale(var(--hit-start)); animation-timing-function: ease-out; }
+  12% {
+    transform: scale(var(--hit-size));
+    animation-timing-function: linear(0, 0.095, 0.34, 0.661, 0.987, 1.256, 1.429, 1.492, 1.453, 1.337, 1.181, 1.019, 0.884,
+    0.794, 0.758, 0.774, 0.828, 0.904, 0.984, 1.052, 1.099, 1.119, 1.113, 1.088, 1.051, 1.011,
+    0.977, 0.953, 0.942, 0.944, 0.956, 0.973, 0.993, 1.01, 1.022, 1.028, 1.028, 1.023, 1.014, 1.004,
+    0.996, 0.989, 0.986, 0.986, 0.989, 0.993, 0.997, 1.002, 1);
+  }
+  100% { transform: scale(1); }
+}
+@keyframes hit-shake {
+  0% { translate: calc(var(--hit-shake) * -1) calc(var(--hit-shake) * 0.4); }
+  20% { translate: calc(var(--hit-shake) * 0.9) calc(var(--hit-shake) * -0.5); }
+  40% { translate: calc(var(--hit-shake) * -0.6) calc(var(--hit-shake) * -0.3); }
+  60% { translate: calc(var(--hit-shake) * 0.4) calc(var(--hit-shake) * 0.3); }
+  80% { translate: calc(var(--hit-shake) * -0.2) 0px; }
+  100% { translate: 0px 0px; }
+}
+@keyframes hit-flash {
+  from, to { background: var(--hit-color); }
+}
+
+/* The spring curves */
+:root {
+  --spring-tight:
+    linear(0, 0.098, 0.329, 0.607, 0.865, 1.063, 1.184, 1.232, 1.221, 1.173, 1.109, 1.047, 0.996,
+    0.963, 0.947, 0.947, 0.956, 0.97, 0.985, 0.998, 1.007, 1.012, 1.013, 1.011, 1);
+  --spring-loose:
+    linear(0, 0.095, 0.34, 0.661, 0.987, 1.256, 1.429, 1.492, 1.453, 1.337, 1.181, 1.019, 0.884,
+    0.794, 0.758, 0.774, 0.828, 0.904, 0.984, 1.052, 1.099, 1.119, 1.113, 1.088, 1.051, 1.011,
+    0.977, 0.953, 0.942, 0.944, 0.956, 0.973, 0.993, 1.01, 1.022, 1.028, 1.028, 1.023, 1.014, 1.004,
+    0.996, 0.989, 0.986, 0.986, 0.989, 0.993, 0.997, 1.002, 1);
+}
