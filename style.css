@@ -9,6 +9,8 @@
   --hue-3: +5;   --saturation-3: -70;  --brightness-3: +20;   --position-3: 50;
   --hue-4: +150;      --saturation-4: -98;   --brightness-4: +36 ;   --position-4: 80;
   --icons: 396px;
+  --watercolor: 0.5;        
+  --watercolor-bottom: 0.15; 
 
   --black: #0d1211;          /* the black part of the page + the blobby edge */
   --text: #bebec3;
@@ -72,6 +74,29 @@ hr {
   background: var(--gradient);
   color: #414534;
   text-align: center;
+  isolation: isolate;        /* keeps the watercolor behind everything in here */
+}
+
+/* Watercolor: shifts the gradient's hue and saturation, not its brightness */
+.hero::before, .hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(gfx/watercolorHint.jpg) center / 1600px;   /* tiles on wide screens */
+  pointer-events: none;
+}
+.hero::before {
+  mix-blend-mode: color;
+  opacity: var(--watercolor);
+  -webkit-mask: linear-gradient(black 35%, rgb(0 0 0 / var(--watercolor-bottom)) 75%);
+  mask: linear-gradient(black 35%, rgb(0 0 0 / var(--watercolor-bottom)) 75%);
+}
+.hero::after {               /* a hint of cream in the white part, where there is no colour to shift */
+  mix-blend-mode: multiply;
+  opacity: calc(var(--watercolor) * 0.14);
+  -webkit-mask: linear-gradient(transparent 15%, rgb(0 0 0 / var(--watercolor-bottom)) 60%);
+  mask: linear-gradient(transparent 15%, rgb(0 0 0 / var(--watercolor-bottom)) 60%);
 }
 
 .languages { padding: 32px 0 28px; }
