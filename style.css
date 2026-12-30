@@ -293,8 +293,28 @@ footer {
 
 /* Phones */
 @media (max-width: 680px) {
-  section { padding: 0 20px; }
-  h2 { font-size: 32px; }
-  .intro { margin-bottom: 40px; font-size: 24px; }
-  .newsletter { padding: 0 16px; }
+  section { padding: 0 min(30px, 8.4vw); }
+  .snake { width: min(610px, 100% - 48px); }
+  h2 { font-size: clamp(20px, 8.4vw, 32px); }
+  h3 { font-size: clamp(15px, (100vw - min(60px, 16.8vw)) / var(--title-width), 24px); }
+  .game h3 { font-size: clamp(15px, (100vw - min(60px, 16.8vw)) / var(--title-width), 28px); }
+  .intro { margin-bottom: 40px; font-size: clamp(12px, (100vw - 47px) / var(--intro-width), clamp(17px, 5.2vw, 24px)); }
+  .newsletter { padding: 0 min(26px, 7.3vw); }
+  .newsletter b { display: block; margin: 0 -10px; font-size: clamp(12px, (100vw - 47px) / var(--newsletter-width), 16px); text-wrap: balance; }
+
+  .languages { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 4px; padding: 32px 12px 28px; }
+  .languages button { padding: 0 clamp(6px, 2.1vw, 10px); font-size: clamp(12px, 3.8vw, 14px); }
+
+  .socials { display: flex; justify-content: center; gap: min(8px, 2vw); padding: 0 16px; }
+  .socials a { flex: 0 1 32px; min-width: 0; height: 38px; }
+  .socials img { display: block; width: 100%; height: auto; margin: 0; }
+
+  /* Longest line in font sizes: the text shrinks until it fits */
+  :root { --intro-width: 13.3; --newsletter-width: 24.4; --title-width: 11.6; }
+  :root:lang(en) { --intro-width: 9.7; --newsletter-width: 21.3; }
+  :root:lang(zh) { --intro-width: 10.3; --newsletter-width: 19.6; }
+  :root:lang(pt) { --newsletter-width: 23.6; }
+  :root:lang(es) { --intro-width: 11.4; --newsletter-width: 22.7; }
+  :root:lang(ja) { --title-width: 17.5; }
+  :root:lang(ko) { --newsletter-width: 17.8; }
 }
