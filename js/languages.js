@@ -1,4 +1,23 @@
+// After changing something here, run: node build.js   (it puts the text in the page of each language)
 const TEXT = {
+  /* ============ SEARCH ENGINES (tab title, and the text under it in search results) ============ */
+  page_title: {
+    en: "snekflat | Indie game developer of Wuppo &amp; Tiny Terry's Turbo Trip",
+    zh: 'snekflat | 独立游戏《瞎闹猎车手》和《Wuppo (巫泡)》的开发者',
+    pt: "snekflat | Desenvolvedor indie de Wuppo e Tiny Terry's Turbo Trip",
+    es: "snekflat | Desarrollador indie de Wuppo y Tiny Terry's Turbo Trip",
+    ja: 'snekflat | 「タイニー・テリーのターボ・トリップ」と「Wuppo」のインディーゲーム開発者',
+    ko: 'snekflat | 타이니 테리의 터보 여행, Wuppo (워포) 인디 게임 개발자',
+  },
+  page_description: {
+    en: "Independent game developer. Created Wuppo (巫泡) & Tiny Terry's Turbo Trip (瞎闹猎车手). Likes creating games with bizarre worlds and busy characters.",
+    zh: "独立游戏开发者，作品有《瞎闹猎车手》(Tiny Terry's Turbo Trip) 和《Wuppo》(巫泡)。喜欢做游戏：怪怪的世界，忙忙的角色。",
+    pt: "Desenvolvedor independente de jogos. Criou Wuppo e Tiny Terry's Turbo Trip. Gosta de fazer jogos com mundos estranhos e personagens briguentos.",
+    es: "Desarrollador independiente de videojuegos. Creó Wuppo y Tiny Terry's Turbo Trip. Le gusta hacer juegos con mundos extraños y personajes traviesos.",
+    ja: "インディーゲーム開発者。「タイニー・テリーのターボ・トリップ」(Tiny Terry's Turbo Trip) と「Wuppo」を制作。ヘンテコな世界と、せわしないキャラたちのゲームを作るのが好きです。",
+    ko: "인디 게임 개발자. 타이니 테리의 터보 여행(Tiny Terry's Turbo Trip)과 Wuppo(워포)를 만들었어요. 이상한 세계와 정신없이 바쁜 캐릭터가 나오는 게임을 좋아해요.",
+  },
+
   /* ============ TOP ============ */
   intro: {
     en: 'i like making games<br>with bizarre worlds <br>& busy characters.',

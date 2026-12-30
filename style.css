@@ -101,7 +101,8 @@ hr {
 
 .languages { padding: 32px 0 28px; }
 
-.languages button {
+.languages a {
+  display: inline-block;
   vertical-align: top;
   height: 28px;
   padding: 0 10px;
@@ -109,10 +110,10 @@ hr {
   border-radius: 8px;
   background: #876d31;
   color: white;
-  font-size: 14px;
-  cursor: pointer;
+  font: 14px/28px Arial, sans-serif;
+  text-decoration: none;
 }
-.languages button:hover { background: black; }
+.languages a:hover { background: black; }
 
 .intro {
   margin: 28px 16px 62px;
@@ -328,7 +329,7 @@ footer {
   .newsletter b { display: block; margin: 0 -10px; font-size: clamp(12px, (100vw - 47px) / var(--newsletter-width), 16px); text-wrap: balance; }
 
   .languages { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 4px; padding: 32px 12px 28px; }
-  .languages button { padding: 0 clamp(6px, 2.1vw, 10px); font-size: clamp(12px, 3.8vw, 14px); }
+  .languages a { padding: 0 clamp(6px, 2.1vw, 10px); font-size: clamp(12px, 3.8vw, 14px); }
 
   .socials { display: flex; justify-content: center; gap: min(8px, 2vw); padding: 0 16px; }
   .socials a { flex: 0 1 32px; min-width: 0; height: 38px; }

@@ -17,7 +17,7 @@ function setLanguage(lang) {
   document.querySelectorAll('[data-placeholder]').forEach((el) => { el.placeholder = text(el.dataset.placeholder); });
   showNewsletter(lang);
   showVideos(lang);
-  document.querySelectorAll('[data-lang]').forEach((el) => { el.setAttribute('aria-pressed', el.dataset.lang === lang); });
+  document.querySelectorAll('[data-lang]').forEach((el) => { el.toggleAttribute('aria-current', el.dataset.lang === lang); });
 }
 
 /* ---- Is a site blocked or down? ------------------------------------------ */
@@ -101,11 +101,31 @@ document.addEventListener('error', (e) => {
   if (e.target.tagName === 'VIDEO' && e.target.error?.code === MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED) e.target.hidden = true;
 }, true);
 
-document.querySelectorAll('[data-lang]').forEach((button) => {
-  button.addEventListener('click', () => setLanguage(button.dataset.lang));
+// Every language has its own page (made by build.js), but a click switches the text without loading it.
+document.querySelectorAll('[data-lang]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    try { localStorage.language = link.dataset.lang; } catch { /* storage is blocked */ }
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;             // opens in a new tab or window
+    e.preventDefault();
+    setLanguage(link.dataset.lang);
+    if (location.protocol === 'file:') return;
+    const address = link.href;
+    const base = document.querySelector('base') ?? document.head.appendChild(document.createElement('base'));
+    base.href = document.baseURI;                                 // keeps gfx/, js/ and videos/ working at the new address
+    history.replaceState(null, '', address);
+  });
 });
 
-setLanguage((navigator.language || 'en').substring(0, 2));
+// The main page picks the language chosen before, or else that of the browser. /zh/, /ja/, ... are always in their own.
+function firstLanguage() {
+  const page = document.documentElement.lang;
+  if (page !== 'en') return page;
+  let chosen;
+  try { chosen = localStorage.language; } catch { /* storage is blocked */ }
+  return chosen || (navigator.language || 'en').substring(0, 2);
+}
+
+setLanguage(firstLanguage());
 
 /* ---- Own newsletter form (Cloudflare Worker at /api/subscribe) ----------- */
 const form = document.getElementById('subscribe-form');

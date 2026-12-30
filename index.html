@@ -1,16 +1,94 @@
 <!doctype html>
+<!-- After changing this page or js/languages.js, run: node build.js -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>snekflat</title>
-  <meta name="description" content="Independent game developer. Created Wuppo & Tiny Terry's Turbo Trip. Likes creating games with bizarre worlds and busy characters.">
-  <meta name="keywords" content="TTTT, Wuppo, MLD, Knuist, Perzik, Lars Korendijk, Knuistperzik, Knuist en Perzik, Knuist and Perzik, Knuist & Perzik, wuppogame, game, Dutch, Netherlands, Tiny Terry's Turbo Trip, Thomas de Waard, twlkd, greencream, snekflat, Tiny Terry, Turbo Trip, Steam, Nintendo Switch, Playstation, independent, indie game, indiegame, indiegames">
+  <title data-text="page_title">snekflat | Indie game developer of Wuppo &amp; Tiny Terry's Turbo Trip</title>
+  <meta name="description" content="Independent game developer. Created Wuppo (巫泡) &amp; Tiny Terry's Turbo Trip (瞎闹猎车手). Likes creating games with bizarre worlds and busy characters.">
+  <meta name="keywords" content="TTTT, Wuppo, MLD, Knuist, Perzik, Lars Korendijk, Knuistperzik, Knuist en Perzik, Knuist and Perzik, Knuist & Perzik, wuppogame, game, Dutch, Netherlands, Tiny Terry's Turbo Trip, Thomas de Waard, twlkd, greencream, snekflat, Tiny Terry, Turbo Trip, Steam, Nintendo Switch, Playstation, independent, indie game, indiegame, indiegames, 瞎闹猎车手, 瞎鬧獵車手, 巫泡, 独立游戏, タイニー・テリーのターボ・トリップ, インディーゲーム, 타이니 테리의 터보 여행, 워포, 인디게임">
+  <link rel="canonical" href="https://snekflat.com/">
+
+  <!-- The same page in other languages (made by build.js) -->
+  <link rel="alternate" hreflang="x-default" href="https://snekflat.com/">
+  <link rel="alternate" hreflang="en" href="https://snekflat.com/">
+  <link rel="alternate" hreflang="zh" href="https://snekflat.com/zh/">
+  <link rel="alternate" hreflang="pt" href="https://snekflat.com/pt/">
+  <link rel="alternate" hreflang="es" href="https://snekflat.com/es/">
+  <link rel="alternate" hreflang="ja" href="https://snekflat.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://snekflat.com/ko/">
+
+  <!-- Preview when the link is shared (Discord, X, Bluesky, ...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="snekflat">
+  <meta property="og:url" content="https://snekflat.com/">
+  <meta property="og:title" content="snekflat">
+  <meta property="og:description" content="Independent game developer. Created Wuppo &amp; Tiny Terry's Turbo Trip. Likes creating games with bizarre worlds and busy characters.">
+  <meta property="og:image" content="https://snekflat.com/videos/trailer_tttt.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Tiny Terry's Turbo Trip">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@snekflat">
+
+  <!-- Tells search engines who snekflat is, and what the games are called in other languages -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "snekflat",
+        "url": "https://snekflat.com/",
+        "publisher": { "@id": "https://snekflat.com/#snekflat" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://snekflat.com/#snekflat",
+        "name": "snekflat",
+        "url": "https://snekflat.com/",
+        "logo": "https://snekflat.com/gfx/logo.png",
+        "description": "Independent game developer from the Netherlands",
+        "sameAs": [
+          "https://store.steampowered.com/dev/snekflat",
+          "https://www.youtube.com/@snekflat",
+          "https://x.com/snekflat",
+          "https://bsky.app/profile/snekflat.com",
+          "https://substack.com/@snekflat"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Tiny Terry's Turbo Trip",
+        "alternateName": ["TTTT", "瞎闹猎车手", "瞎鬧獵車手", "タイニー・テリーのターボ・トリップ", "타이니 테리의 터보 여행"],
+        "description": "Step into Terry's flip-flops as you freely explore the absurd tiny open world of Sprankelwater. An anarchist city filled with hilarious characters and wholesome discoveries.",
+        "url": "https://store.steampowered.com/app/2238040/",
+        "image": "https://snekflat.com/videos/trailer_tttt.jpg",
+        "datePublished": "2024-05-30",
+        "gamePlatform": ["PC", "Nintendo Switch", "PlayStation 5"],
+        "author": { "@id": "https://snekflat.com/#snekflat" },
+        "publisher": { "@type": "Organization", "name": "Super Rare Games", "url": "https://superraregames.com/" }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Wuppo",
+        "alternateName": ["Wuppo: Definitive Edition", "巫泡", "워포"],
+        "description": "Play as an exiled 'wum' looking for a new home in this bizarre but charming world, filled with strange creatures, puzzles, monsters and political chaos.",
+        "url": "https://store.steampowered.com/app/400630/",
+        "image": "https://snekflat.com/videos/trailer_wuppo.jpg",
+        "datePublished": "2016-09-29",
+        "gamePlatform": ["PC", "Nintendo Switch", "PlayStation 4", "Xbox One"],
+        "author": { "@id": "https://snekflat.com/#snekflat" }
+      }
+    ]
+  }
+  </script>
+
   <link rel="icon" href="gfx/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&display=swap">
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
   <link rel="stylesheet" href="springy.css?v=7">
 </head>
 <body>
@@ -19,12 +97,12 @@
   <header class="hero">
 
     <nav class="languages">
-      <button class="springy hittable" data-lang="en">ENG</button>
-      <button class="springy hittable" data-lang="zh">中文</button>
-      <button class="springy hittable" data-lang="pt">PTBR</button>
-      <button class="springy hittable" data-lang="es">ESP</button>
-      <button class="springy hittable" data-lang="ja">日本語</button>
-      <button class="springy hittable" data-lang="ko">한국어</button>
+      <a class="springy hittable" data-lang="en" hreflang="en" href="./">ENG</a>
+      <a class="springy hittable" data-lang="zh" hreflang="zh" href="zh/">中文</a>
+      <a class="springy hittable" data-lang="pt" hreflang="pt" href="pt/">PTBR</a>
+      <a class="springy hittable" data-lang="es" hreflang="es" href="es/">ESP</a>
+      <a class="springy hittable" data-lang="ja" hreflang="ja" href="ja/">日本語</a>
+      <a class="springy hittable" data-lang="ko" hreflang="ko" href="ko/">한국어</a>
     </nav>
 
     <!-- js/snake.js draws the playable version on top of this image -->
@@ -32,7 +110,7 @@
       <img src="gfx/logo.png" width="610" height="363" alt="snekflat" draggable="false">
     </div>
 
-    <p class="intro" data-text="intro"></p>
+    <p class="intro" data-text="intro">i like making games<br>with bizarre worlds <br>& busy characters.</p>
 
     <div class="socials">
       <a href="https://store.steampowered.com/dev/snekflat"><img class="springy" src="gfx/icon_steam_dark.png" alt="Steam"></a>
@@ -44,15 +122,15 @@
     </div>
 
     <div class="newsletter">
-      <b data-text="newsletter"></b>
+      <b data-text="newsletter">Things change, but not your email address. <br>Subscribe for important announcements.</b>
 
       <iframe class="substack" id="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no"></iframe>
 
       <!-- Own form: in Chinese, and when Substack does not load -->
       <div id="own-newsletter" hidden>
         <form class="subscribe" id="subscribe-form">
-          <input type="email" name="email" data-placeholder="newsletter_placeholder" required>
-          <button type="submit" data-text="newsletter_button"></button>
+          <input type="email" name="email" data-placeholder="newsletter_placeholder" placeholder="Your email address" required>
+          <button type="submit" data-text="newsletter_button">Subscribe</button>
         </form>
         <p class="subscribe-message" id="subscribe-message"></p>
       </div>
@@ -73,17 +151,17 @@
 
     <!-- ============ GAMES ============ -->
     <section>
-      <h2 class="bright lines" data-text="games"></h2>
+      <h2 class="bright lines" data-text="games">My Games</h2>
 
       <!-- Tiny Terry's Turbo Trip -->
       <article class="game">
-        <h3 data-text="game_tttt"></h3>
+        <h3 data-text="game_tttt">Tiny Terry's Turbo Trip</h3>
         <p class="release">2024</p>
         <div class="video" data-youtube="THZd3iR770s" data-file="videos/trailer_tttt" data-title="Tiny Terry's Turbo Trip"></div>
-        <p data-text="game_tttt_description"></p>
+        <p data-text="game_tttt_description">Step into Terry's flip-flops as you freely explore the absurd tiny open world of ✨Sprankelwater✨. An anarchist city filled with hilarious characters and wholesome discoveries.</p>
 
         <div class="links">
-          <span data-text="available"></span><br>
+          <span data-text="available">Available on: </span><br>
           <a href="https://store.steampowered.com/app/2238040/Tiny_Terrys_Turbo_Trip">Steam <img src="gfx/icon_steam64.png" alt=""></a>
           | <a href="https://store.epicgames.com/en-US/p/tiny-terrys-turbo-trip-2d23c7">Epic Game Store</a>
           | <a href="https://store.playstation.com/nl-nl/product/EP6930-PPSA26877_00-0669157732693553">Playstation 5</a>
@@ -91,7 +169,7 @@
 
           <!-- Physical editions -->
           <div class="physical">
-            <b data-text="tttt_physical_edition"></b>
+            <b data-text="tttt_physical_edition">Physical Edition (limited supply)</b>
             <div class="covers">
               <a href="https://superraregames.com/products/srg-150-tiny-terrys-turbo-trip-switch"><img src="https://superraregames.com/cdn/shop/files/TTTT_SW-Gamecase_ada2b69e-22ca-4160-a462-ed3e91709e6a.png?v=1771524672" alt="Nintendo Switch Physical"></a>
               <a href="https://superraregames.com/products/ps5-23-tiny-terrys-turbo-trip-ps5-reprint"><img src="https://superraregames.com/cdn/shop/files/PS_TTTT_PS-Gamecase.png?v=1770807194" alt="PS5 Physical"></a>
@@ -110,13 +188,13 @@
 
       <!-- Wuppo -->
       <article class="game">
-        <h3 data-text="game_wuppo"></h3>
+        <h3 data-text="game_wuppo">Wuppo</h3>
         <p class="release">2016, Definitive Edition: 2019</p>
         <div class="video" data-youtube="hhH6dc3xeDA" data-file="videos/trailer_wuppo" data-title="Wuppo"></div>
-        <p data-text="game_wuppo_description"></p>
+        <p data-text="game_wuppo_description">Play as an exiled 'wum' looking for a new home in this bizarre but charming world, filled with strange creatures, puzzles, monsters and political chaos.</p>
 
         <div class="links">
-          <span data-text="available"></span><br>
+          <span data-text="available">Available on: </span><br>
           <a href="http://store.steampowered.com/app/400630/">Steam <img src="gfx/icon_steam64.png" alt=""></a>
           | <a href="https://www.nintendo.com/games/wuppo-definitive-edition-switch/">Nintendo Switch <img src="gfx/icon_switch64.png" alt=""></a>
           | <a href="https://www.gog.com/game/wuppo">GOG</a>
@@ -132,25 +210,73 @@
     <!-- ============ RECOGNITION ============ -->
     <section>
       <img class="laurels" src="gfx/recognition.png" width="286" height="166" alt="">
-      <h2 class="lines" data-text="recognition_title"></h2>
-      <div data-text="recognition"></div>
+      <h2 class="lines" data-text="recognition_title">Recognition</h2>
+      <div data-text="recognition">
+      <h3>Tiny Terry's Turbo Trip:</h3>
+      <a href="https://store.steampowered.com/app/2238040/Tiny_Terrys_Turbo_Trip/">± 95% Overwhelmingly Positive on Steam</a>
+      <strong>Finalist:</strong>
+      <ul>
+        <li>Best Game - Dutch Game Awards 2024</li>
+        <li>Best Game Design - Dutch Game Awards 2024</li>
+        <li>Best Art - Dutch Game Awards 2024</li>
+        <li>Grand Prix - BIC Festival 2024</li>
+        <li>Jury Prize - BIC Festival 2024</li>
+      </ul>
+      <strong>Official Selection:</strong>
+      <ul>
+        <li>London Games Festival (2024)</li>
+        <li>Guerrilla Collective (2024)</li>
+        <li>Cozy Quest (2025)</li>
+        <li>Humble Choice (2025)</li>
+        <li>Super Rare Games - 150th Physical Release (2026)</li>
+      </ul>
+      <h3>Wuppo:</h3>
+      <a href="https://store.steampowered.com/app/400630/Wuppo_Definitive_Edition/">± 95% Overwhelmingly Positive on Steam</a>
+      <strong>Selected Press:</strong>
+      <ul>
+        <li><i>"Wuppo, the most overlooked hidden gem on Steam" - </i><a href="https://www.pcgamer.com/this-algorithm-picks-out-steams-best-hidden-gems/">PCGamer</a></li>
+        <li><i>"The Joy of becoming a better person in Wuppo" -</i> <a href="https://www.rockpapershotgun.com/wuppo-self-improvement">RockPaperShotgun</a></li>
+      </ul>
+      <strong>Finalist:</strong>
+      <ul>
+        <li>Best Game - BIG Festival 2017</li>
+        <li>Best Narrative - BIG Festival 2017</li>
+        <li>Grand Prix - BIC Fest 2017</li>
+        <li>Best Game Design - BIC Fest 2017</li>
+        <li>Best Art - BIC Fest 2017</li>
+        <li>Best Audio - BIC Fest 2017</li>
+        <li>Best Game Design - Dutch Game Awards 2017</li>
+        <li>Gamekings Award (Audience Choice) - Dutch Game Awards 2017</li>
+      </ul>
+      <strong>Official Selection:</strong>
+      <ul>
+        <li>Respawn 2017</li>
+        <li>Holland Pavilion Tokyo Game Show 2015</li>
+        <li>Humble Monthly #22 (2017)</li>
+        <li>Humble Overwhelmingly Positive Bundle #2 (2018)</li>
+      </ul>
+    </div>
       <hr>
     </section>
 
     <!-- ============ OTHER WORK ============ -->
     <section>
-      <h2 class="lines" data-text="other_work"></h2>
+      <h2 class="lines" data-text="other_work">Other Work</h2>
       <ul>
-        <li><a href="https://www.youtube.com/watch?v=o9DofskLbN8">GNOME SHOW</a> (2026) - <span data-text="writing_assistance"></span></li>
-        <li><a href="https://store.steampowered.com/app/1671210/DELTARUNE/">DELTARUNE Chapter 2</a> (2021) - <span data-text="programming_assistance"></span></li>
+        <li><a href="https://www.youtube.com/watch?v=o9DofskLbN8">GNOME SHOW</a> (2026) - <span data-text="writing_assistance">Writing Assistance</span></li>
+        <li><a href="https://store.steampowered.com/app/1671210/DELTARUNE/">DELTARUNE Chapter 2</a> (2021) - <span data-text="programming_assistance">Programming Assistance</span></li>
       </ul>
       <hr>
     </section>
 
     <!-- ============ WHAT'S NEXT (M.L.D.) ============ -->
     <section>
-      <h2 data-text="mld_title"></h2>
-      <p data-text="mld"></p>
+      <h2 data-text="mld_title">What's next?</h2>
+      <p data-text="mld">
+      I am currently (still!!!) working on my most ambitious game ever. The acronym for it is M.L.D. (not full name, that's still secret). It does not have a store page yet, because I want your first impression to be amazing.
+      <br><br>
+      M.L.D. takes place in an entirely new world, but it shares the spirit of Wuppo in many ways. Everything is coming along great. Much more info will follow once I have a trailer ready.
+    </p>
       <hr>
     </section>
 
@@ -158,8 +284,8 @@
 
   <footer>© 2026 snekflat</footer>
 
-  <script src="js/languages.js?v=3"></script>
-  <script src="js/site.js?v=4"></script>
+  <script src="js/languages.js?v=4"></script>
+  <script src="js/site.js?v=5"></script>
   <script src="js/springy.js?v=3"></script>
   <script src="js/snake.js?v=3"></script>
 
