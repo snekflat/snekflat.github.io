@@ -24,7 +24,7 @@
   transition-timing-function: var(--spring-loose), ease-out;
 }
 
-.languages .springy { --size: 1.1; }
+.languages .springy, .tiles .springy { --size: 1.1; }
 
 /* ============================================================================
    HIT ON CLICK (class="hittable")

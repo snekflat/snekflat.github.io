@@ -88,8 +88,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&display=swap">
-  <link rel="stylesheet" href="style.css?v=16">
-  <link rel="stylesheet" href="springy.css?v=7">
+  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="springy.css?v=8">
 </head>
 <body>
 
@@ -111,6 +111,13 @@
     </div>
 
     <p class="intro" data-text="intro">i like making games<br>with bizarre worlds <br>& busy characters.</p>
+
+    <!-- Jump to each game -->
+    <nav class="tiles">
+      <a class="springy" href="#tttt"><img src="gfx/tile_tttt.jpg" width="320" height="320" alt="Tiny Terry's Turbo Trip" draggable="false"></a>
+      <a class="springy" href="#wuppo"><img src="gfx/tile_wuppo.jpg" width="320" height="320" alt="Wuppo" draggable="false"></a>
+      <a class="springy" href="#mld"><img src="gfx/tile_mld.jpg" width="320" height="320" alt="M.L.D." draggable="false"></a>
+    </nav>
 
     <div class="socials">
       <a href="https://store.steampowered.com/dev/snekflat"><img class="springy" src="gfx/icon_steam_dark.png" alt="Steam"></a>
@@ -155,7 +162,7 @@
       <h2 class="bright lines" data-text="games">My Games</h2>
 
       <!-- Tiny Terry's Turbo Trip -->
-      <article class="game">
+      <article class="game" id="tttt">
         <h3 data-text="game_tttt">Tiny Terry's Turbo Trip</h3>
         <p class="release">2024</p>
         <div class="video" data-youtube="THZd3iR770s" data-file="videos/trailer_tttt" data-title="Tiny Terry's Turbo Trip"></div>
@@ -188,7 +195,7 @@
       <hr>
 
       <!-- Wuppo -->
-      <article class="game">
+      <article class="game" id="wuppo">
         <h3 data-text="game_wuppo">Wuppo</h3>
         <p class="release">2016, Definitive Edition: 2019</p>
         <div class="video" data-youtube="hhH6dc3xeDA" data-file="videos/trailer_wuppo" data-title="Wuppo"></div>
@@ -209,7 +216,7 @@
     </section>
 
     <!-- ============ WHAT'S NEXT (M.L.D.) ============ -->
-    <section>
+    <section id="mld">
       <h2 data-text="mld_title">What's next?</h2>
       <p data-text="mld">
       I am currently (still!!!) working on my most ambitious game ever. The acronym for it is M.L.D. (not full name, that's still secret). It does not have a store page yet, because I want your first impression to be amazing.
@@ -316,7 +323,7 @@
   <footer>© 2026 snekflat</footer>
 
   <script src="js/languages.js?v=5"></script>
-  <script src="js/site.js?v=6"></script>
+  <script src="js/site.js?v=7"></script>
   <script src="js/springy.js?v=3"></script>
   <script src="js/snake.js?v=3"></script>
 

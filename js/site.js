@@ -119,11 +119,13 @@ document.querySelectorAll('[data-lang]').forEach((link) => {
   });
 });
 
-// The email icon at the top. A normal #contact link would go to the English page, because of the <base> in the others.
-document.querySelector('[href="#contact"]').addEventListener('click', (e) => {
-  if (e.ctrlKey || e.metaKey || e.shiftKey) return;               // opens in a new tab or window
-  e.preventDefault();
-  document.getElementById('contact').scrollIntoView();
+// The game tiles and the email icon at the top. A normal #contact link would go to the English page, because of the <base> in the others.
+document.querySelectorAll('[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;             // opens in a new tab or window
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href')).scrollIntoView();
+  });
 });
 
 // The main page picks the language chosen before, or else that of the browser. /zh/, /ja/, ... are always in their own.
