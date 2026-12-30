@@ -89,7 +89,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&display=swap">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
   <link rel="stylesheet" href="springy.css?v=7">
 </head>
 <body>
@@ -120,20 +120,21 @@
       <a href="https://x.com/snekflat"><img class="springy" src="gfx/icon_x.png" alt="X"></a>
       <a href="https://bsky.app/profile/snekflat.com"><img class="springy" src="gfx/icon_bsky.png" alt="BlueSky"></a>
       <a href="https://substack.com/@snekflat"><img class="springy" src="gfx/icon_substack.png" alt="Substack"></a>
+      <a href="#contact"><img class="springy" src="gfx/icon_email.png" alt="Contact"></a>
     </div>
 
     <div class="newsletter">
       <b data-text="newsletter">As coisas mudam, mas seu e-mail não. <br>Inscreva-se para receber anúncios importantes.</b>
 
-      <iframe class="substack" id="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no"></iframe>
+      <iframe class="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no"></iframe>
 
       <!-- Own form: in Chinese, and when Substack does not load -->
-      <div id="own-newsletter" hidden>
-        <form class="subscribe" id="subscribe-form">
+      <div class="own-newsletter" hidden>
+        <form class="subscribe">
           <input type="email" name="email" data-placeholder="newsletter_placeholder" placeholder="Seu e-mail" required>
           <button type="submit" data-text="newsletter_button">Inscrever-se</button>
         </form>
-        <p class="subscribe-message" id="subscribe-message"></p>
+        <p class="subscribe-message"></p>
       </div>
     </div>
 
@@ -208,6 +209,30 @@
       <hr>
     </section>
 
+    <!-- ============ WHAT'S NEXT (M.L.D.) ============ -->
+    <section>
+      <h2 data-text="mld_title">E agora?</h2>
+      <p data-text="mld">
+      No momento, (ainda!!!) estou trabalhando no jogo mais ambicioso que já fiz. O acrônimo dele é M.L.D. (não é o nome completo, que ainda é secreto). Ele ainda não tem uma página na loja, porque quero que sua primeira impressão seja incrível.
+      <br><br>
+      M.L.D. se passa em um mundo totalmente novo, mas compartilha o espírito de Wuppo de muitas maneiras. Tudo está indo muito bem. Mais informações virão assim que eu tiver um trailer pronto. Mal posso esperar!
+    </p>
+
+      <!-- Same newsletter as at the top -->
+      <div class="newsletter">
+        <b data-text="newsletter_again">Não quer perder a revelação de M.L.D.? <br>Inscreva-se para receber anúncios importantes.</b>
+        <iframe class="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no" loading="lazy"></iframe>
+        <div class="own-newsletter" hidden>
+          <form class="subscribe">
+            <input type="email" name="email" data-placeholder="newsletter_placeholder" placeholder="Seu e-mail" required>
+            <button type="submit" data-text="newsletter_button">Inscrever-se</button>
+          </form>
+          <p class="subscribe-message"></p>
+        </div>
+      </div>
+      <hr>
+    </section>
+
     <!-- ============ RECOGNITION ============ -->
     <section>
       <img class="laurels" src="gfx/recognition.png" width="286" height="166" alt="">
@@ -270,13 +295,21 @@
       <hr>
     </section>
 
-    <!-- ============ WHAT'S NEXT (M.L.D.) ============ -->
-    <section>
-      <h2 data-text="mld_title">E agora?</h2>
-      <p data-text="mld">
-      No momento, (ainda!!!) estou trabalhando no jogo mais ambicioso que já fiz. O acrônimo dele é M.L.D. (não é o nome completo, que ainda é secreto). Ele ainda não tem uma página na loja, porque quero que sua primeira impressão seja incrível.
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <h2 class="lines" data-text="contact_title">Contato</h2>
+      <p class="contact-who" data-text="contact_who">Festivais, imprensa, negócios:</p>
+      <a class="contact-email" href="mailto:lars@knuistperzik.com"><img src="gfx/icon_email.png" alt="">lars@knuistperzik.com</a>
+      <p data-text="contact">
+      Por favor, escreva em inglês ou holandês :D
       <br><br>
-      M.L.D. se passa em um mundo totalmente novo, mas compartilha o espírito de Wuppo de muitas maneiras. Tudo está indo muito bem. Mais informações virão assim que eu tiver um trailer pronto. Mal posso esperar!
+      <b>Recebo muitos e-mails e nem sempre consigo responder, mas tento ler tudo, mais cedo ou mais tarde!</b>
+      <br><br>
+      Bugs ou outras perguntas rápidas que precisam de resposta: é bem mais fácil falar comigo no <a href="https://discord.com/invite/jmR2j2d">Discord dos entusiastas do snekflat</a>.
+      <br><br>
+      Keys de Tiny Terry's Turbo Trip (criadores de conteúdo): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      No momento não estou contratando nem terceirizando, e não preciso de serviços de marketing, ports ou QA.
     </p>
       <hr>
     </section>
@@ -285,8 +318,8 @@
 
   <footer>© 2026 snekflat</footer>
 
-  <script src="js/languages.js?v=4"></script>
-  <script src="js/site.js?v=5"></script>
+  <script src="js/languages.js?v=5"></script>
+  <script src="js/site.js?v=6"></script>
   <script src="js/springy.js?v=3"></script>
   <script src="js/snake.js?v=3"></script>
 

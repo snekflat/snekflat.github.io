@@ -89,7 +89,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&display=swap">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
   <link rel="stylesheet" href="springy.css?v=7">
 </head>
 <body>
@@ -120,20 +120,21 @@
       <a href="https://x.com/snekflat"><img class="springy" src="gfx/icon_x.png" alt="X"></a>
       <a href="https://bsky.app/profile/snekflat.com"><img class="springy" src="gfx/icon_bsky.png" alt="BlueSky"></a>
       <a href="https://substack.com/@snekflat"><img class="springy" src="gfx/icon_substack.png" alt="Substack"></a>
+      <a href="#contact"><img class="springy" src="gfx/icon_email.png" alt="Contact"></a>
     </div>
 
     <div class="newsletter">
       <b data-text="newsletter">世事无常，你的邮箱不变。 订阅重要通知。</b>
 
-      <iframe class="substack" id="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no"></iframe>
+      <iframe class="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no"></iframe>
 
       <!-- Own form: in Chinese, and when Substack does not load -->
-      <div id="own-newsletter" hidden>
-        <form class="subscribe" id="subscribe-form">
+      <div class="own-newsletter" hidden>
+        <form class="subscribe">
           <input type="email" name="email" data-placeholder="newsletter_placeholder" placeholder="请输入邮箱地址" required>
           <button type="submit" data-text="newsletter_button">订阅</button>
         </form>
-        <p class="subscribe-message" id="subscribe-message"></p>
+        <p class="subscribe-message"></p>
       </div>
     </div>
 
@@ -208,6 +209,30 @@
       <hr>
     </section>
 
+    <!-- ============ WHAT'S NEXT (M.L.D.) ============ -->
+    <section>
+      <h2 data-text="mld_title">接下来呢？</h2>
+      <p data-text="mld">
+      我目前（还在！！！）制作我迄今为止最具野心的游戏。它的缩写是 M.L.D.（这还不是完整名称，完整名称仍然保密）。目前它还没有商店页面，因为我希望你第一次看到它时，就能留下惊艳的印象。
+      <br><br>
+      M.L.D. 的故事发生在一个全新的世界，但在许多方面，它都延续了《Wuppo》的精神。一切进展顺利。等我准备好预告片后，会有更多信息公布。迫不及待了！
+    </p>
+
+      <!-- Same newsletter as at the top -->
+      <div class="newsletter">
+        <b data-text="newsletter_again">不想错过 M.L.D. 的公布？<br>订阅重要通知。</b>
+        <iframe class="substack" data-src="https://snekflat.substack.com/embed" title="Newsletter" scrolling="no" loading="lazy"></iframe>
+        <div class="own-newsletter" hidden>
+          <form class="subscribe">
+            <input type="email" name="email" data-placeholder="newsletter_placeholder" placeholder="请输入邮箱地址" required>
+            <button type="submit" data-text="newsletter_button">订阅</button>
+          </form>
+          <p class="subscribe-message"></p>
+        </div>
+      </div>
+      <hr>
+    </section>
+
     <!-- ============ RECOGNITION ============ -->
     <section>
       <img class="laurels" src="gfx/recognition.png" width="286" height="166" alt="">
@@ -270,13 +295,21 @@
       <hr>
     </section>
 
-    <!-- ============ WHAT'S NEXT (M.L.D.) ============ -->
-    <section>
-      <h2 data-text="mld_title">接下来呢？</h2>
-      <p data-text="mld">
-      我目前（还在！！！）制作我迄今为止最具野心的游戏。它的缩写是 M.L.D.（这还不是完整名称，完整名称仍然保密）。目前它还没有商店页面，因为我希望你第一次看到它时，就能留下惊艳的印象。
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <h2 class="lines" data-text="contact_title">联系我</h2>
+      <p class="contact-who" data-text="contact_who">游戏展、媒体、商务合作：</p>
+      <a class="contact-email" href="mailto:lars@knuistperzik.com"><img src="gfx/icon_email.png" alt="">lars@knuistperzik.com</a>
+      <p data-text="contact">
+      请用英语或荷兰语写邮件 :D
       <br><br>
-      M.L.D. 的故事发生在一个全新的世界，但在许多方面，它都延续了《Wuppo》的精神。一切进展顺利。等我准备好预告片后，会有更多信息公布。迫不及待了！
+      <b>邮件太多，没办法每封都回，但我会尽量慢慢看完！</b>
+      <br><br>
+      Bug 反馈，或者其他需要回复的小问题：在 <a href="https://discord.com/invite/jmR2j2d">snekflat 爱好者 Discord</a> 上找我要容易得多。
+      <br><br>
+      《瞎闹猎车手》激活码（内容创作者）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      我目前不招人，也不找外包，不需要营销、移植或 QA 测试服务。
     </p>
       <hr>
     </section>
@@ -285,8 +318,8 @@
 
   <footer>© 2026 snekflat</footer>
 
-  <script src="js/languages.js?v=4"></script>
-  <script src="js/site.js?v=5"></script>
+  <script src="js/languages.js?v=5"></script>
+  <script src="js/site.js?v=6"></script>
   <script src="js/springy.js?v=3"></script>
   <script src="js/snake.js?v=3"></script>
 

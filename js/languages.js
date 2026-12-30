@@ -134,6 +134,56 @@ const TEXT = {
     ko: '쫓겨난 ‘움’이 되어 새 보금자리를 찾아보세요. 이상하지만 매력적인 이 세계는 별난 생물과 퍼즐, 몬스터, 그리고 정치적 대혼란으로 가득해요.',
   },
 
+  /* ============ WHAT'S NEXT (M.L.D.) ============ */
+  mld_title: {
+    en: "What's next?",
+    zh: '接下来呢？',
+    pt: 'E agora?',
+    es: '¿Y ahora qué?',
+    ja: '次は？',
+    ko: '다음은요?',
+  },
+  mld: {
+    en: `
+      I am currently (still!!!) working on my most ambitious game ever. The acronym for it is M.L.D. (not full name, that's still secret). It does not have a store page yet, because I want your first impression to be amazing.
+      <br><br>
+      M.L.D. takes place in an entirely new world, but it shares the spirit of Wuppo in many ways. Everything is coming along great. Much more info will follow once I have a trailer ready.
+    `,
+    zh: `
+      我目前（还在！！！）制作我迄今为止最具野心的游戏。它的缩写是 M.L.D.（这还不是完整名称，完整名称仍然保密）。目前它还没有商店页面，因为我希望你第一次看到它时，就能留下惊艳的印象。
+      <br><br>
+      M.L.D. 的故事发生在一个全新的世界，但在许多方面，它都延续了《Wuppo》的精神。一切进展顺利。等我准备好预告片后，会有更多信息公布。迫不及待了！
+    `,
+    pt: `
+      No momento, (ainda!!!) estou trabalhando no jogo mais ambicioso que já fiz. O acrônimo dele é M.L.D. (não é o nome completo, que ainda é secreto). Ele ainda não tem uma página na loja, porque quero que sua primeira impressão seja incrível.
+      <br><br>
+      M.L.D. se passa em um mundo totalmente novo, mas compartilha o espírito de Wuppo de muitas maneiras. Tudo está indo muito bem. Mais informações virão assim que eu tiver um trailer pronto. Mal posso esperar!
+    `,
+    es: `
+      Actualmente (¡¡¡todavía!!!) estoy trabajando en el juego más ambicioso que he hecho hasta ahora. Su acrónimo es M.L.D. (no es el nombre completo, ese sigue siendo un secreto). Todavía no tiene una página en la tienda, porque quiero que la primera impresión sea increíble.
+      <br><br>
+      M.L.D. tiene lugar en un mundo completamente nuevo, pero comparte el espíritu de Wuppo en muchos aspectos. Todo está avanzando de maravilla. Habrá mucha más información en cuanto tenga listo un tráiler. ¡No puedo esperar!
+    `,
+    ja: `
+      今は（まだ！！！）これまででいちばん野心的なゲームを作っています。略して M.L.D.（正式名称じゃありません。それはまだ秘密）。ストアページもまだありません。最初に見たとき「すごい！」と思ってほしいからです。
+      <br><br>
+      M.L.D. の舞台はまったく新しい世界ですが、いろんなところに Wuppo の魂が受け継がれています。開発はとても順調です。トレーラーができたら、もっとたくさんお知らせします。
+    `,
+    ko: `
+      지금은 (아직도!!!) 제 인생에서 가장 야심 찬 게임을 만들고 있어요. 줄여서 M.L.D.라고 해요 (정식 이름은 아니에요. 그건 아직 비밀). 상점 페이지도 아직 없어요. 첫인상이 끝내줬으면 하거든요.
+      <br><br>
+      M.L.D.는 완전히 새로운 세계에서 펼쳐지지만, 여러모로 Wuppo의 정신을 이어받았어요. 모든 게 아주 잘 되어가고 있어요. 트레일러가 준비되면 훨씬 더 많은 소식을 전할게요.
+    `,
+  },
+  newsletter_again: {
+    en: "Don't want to miss the reveal of M.L.D.? <br>Subscribe for important announcements.",
+    zh: '不想错过 M.L.D. 的公布？<br>订阅重要通知。',
+    pt: 'Não quer perder a revelação de M.L.D.? <br>Inscreva-se para receber anúncios importantes.',
+    es: '¿No quieres perderte la revelación de M.L.D.? <br>Suscríbete para recibir anuncios importantes.',
+    ja: 'M.L.D. の発表を見逃したくない人へ。<br>大事なお知らせ、メールで届けます。',
+    ko: 'M.L.D. 공개를 놓치고 싶지 않다면? <br>중요한 소식은 메일로 받아보세요.',
+  },
+
   /* ============ RECOGNITION ============ */
   recognition_title: {
     en: 'Recognition',
@@ -442,45 +492,87 @@ const TEXT = {
     ko: '프로그래밍 지원',
   },
 
-  /* ============ WHAT'S NEXT (M.L.D.) ============ */
-  mld_title: {
-    en: "What's next?",
-    zh: '接下来呢？',
-    pt: 'E agora?',
-    es: '¿Y ahora qué?',
-    ja: '次は？',
-    ko: '다음은요?',
+  /* ============ CONTACT (the email address is in index.html) ============ */
+  contact_title: {
+    en: 'Contact',
+    zh: '联系我',
+    pt: 'Contato',
+    es: 'Contacto',
+    ja: 'お問い合わせ',
+    ko: '연락처',
   },
-  mld: {
+  contact_who: {
+    en: 'Festivals, press, business:',
+    zh: '游戏展、媒体、商务合作：',
+    pt: 'Festivais, imprensa, negócios:',
+    es: 'Festivales, prensa, negocios:',
+    ja: 'イベント、メディア、ビジネスのご連絡：',
+    ko: '페스티벌, 언론, 비즈니스 문의:',
+  },
+  contact: {   // the other languages start with an extra line: please write in English or Dutch
     en: `
-      I am currently (still!!!) working on my most ambitious game ever. The acronym for it is M.L.D. (not full name, that's still secret). It does not have a store page yet, because I want your first impression to be amazing.
+      <b>Due to email volume I can't always reply, but I try to read everything eventually!</b>
       <br><br>
-      M.L.D. takes place in an entirely new world, but it shares the spirit of Wuppo in many ways. Everything is coming along great. Much more info will follow once I have a trailer ready.
+      Bug reports or other quick questions that require a response: I'm way easier to reach via the <a href="https://discord.com/invite/jmR2j2d">snekflat enthusiasts Discord</a>.
+      <br><br>
+      Tiny Terry's Turbo Trip keys (content creators): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      I am currently not looking to hire or outsource, and I don't need marketing, porting or QA services.
     `,
     zh: `
-      我目前（还在！！！）制作我迄今为止最具野心的游戏。它的缩写是 M.L.D.（这还不是完整名称，完整名称仍然保密）。目前它还没有商店页面，因为我希望你第一次看到它时，就能留下惊艳的印象。
+      请用英语或荷兰语写邮件 :D
       <br><br>
-      M.L.D. 的故事发生在一个全新的世界，但在许多方面，它都延续了《Wuppo》的精神。一切进展顺利。等我准备好预告片后，会有更多信息公布。迫不及待了！
+      <b>邮件太多，没办法每封都回，但我会尽量慢慢看完！</b>
+      <br><br>
+      Bug 反馈，或者其他需要回复的小问题：在 <a href="https://discord.com/invite/jmR2j2d">snekflat 爱好者 Discord</a> 上找我要容易得多。
+      <br><br>
+      《瞎闹猎车手》激活码（内容创作者）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      我目前不招人，也不找外包，不需要营销、移植或 QA 测试服务。
     `,
     pt: `
-      No momento, (ainda!!!) estou trabalhando no jogo mais ambicioso que já fiz. O acrônimo dele é M.L.D. (não é o nome completo, que ainda é secreto). Ele ainda não tem uma página na loja, porque quero que sua primeira impressão seja incrível.
+      Por favor, escreva em inglês ou holandês :D
       <br><br>
-      M.L.D. se passa em um mundo totalmente novo, mas compartilha o espírito de Wuppo de muitas maneiras. Tudo está indo muito bem. Mais informações virão assim que eu tiver um trailer pronto. Mal posso esperar!
+      <b>Recebo muitos e-mails e nem sempre consigo responder, mas tento ler tudo, mais cedo ou mais tarde!</b>
+      <br><br>
+      Bugs ou outras perguntas rápidas que precisam de resposta: é bem mais fácil falar comigo no <a href="https://discord.com/invite/jmR2j2d">Discord dos entusiastas do snekflat</a>.
+      <br><br>
+      Keys de Tiny Terry's Turbo Trip (criadores de conteúdo): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      No momento não estou contratando nem terceirizando, e não preciso de serviços de marketing, ports ou QA.
     `,
     es: `
-      Actualmente (¡¡¡todavía!!!) estoy trabajando en el juego más ambicioso que he hecho hasta ahora. Su acrónimo es M.L.D. (no es el nombre completo, ese sigue siendo un secreto). Todavía no tiene una página en la tienda, porque quiero que la primera impresión sea increíble.
+      Por favor, escribe en inglés o neerlandés :D
       <br><br>
-      M.L.D. tiene lugar en un mundo completamente nuevo, pero comparte el espíritu de Wuppo en muchos aspectos. Todo está avanzando de maravilla. Habrá mucha más información en cuanto tenga listo un tráiler. ¡No puedo esperar!
+      <b>Recibo muchos correos y no siempre puedo responder, ¡pero intento leerlo todo tarde o temprano!</b>
+      <br><br>
+      Bugs u otras preguntas rápidas que necesiten respuesta: es mucho más fácil encontrarme en el <a href="https://discord.com/invite/jmR2j2d">Discord de entusiastas de snekflat</a>.
+      <br><br>
+      Claves de Tiny Terry's Turbo Trip (creadores de contenido): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      Ahora mismo no busco contratar ni externalizar, y no necesito servicios de marketing, ports ni QA.
     `,
     ja: `
-      今は（まだ！！！）これまででいちばん野心的なゲームを作っています。略して M.L.D.（正式名称じゃありません。それはまだ秘密）。ストアページもまだありません。最初に見たとき「すごい！」と思ってほしいからです。
+      メールは英語かオランダ語でお願いします :D
       <br><br>
-      M.L.D. の舞台はまったく新しい世界ですが、いろんなところに Wuppo の魂が受け継がれています。開発はとても順調です。トレーラーができたら、もっとたくさんお知らせします。
+      <b>メールが多くてお返事できないこともありますが、いつかは全部読むようにしています！</b>
+      <br><br>
+      バグ報告や、返事が必要なちょっとした質問：<a href="https://discord.com/invite/jmR2j2d">snekflat ファンの Discord</a> のほうがずっとつかまりやすいです。
+      <br><br>
+      「タイニー・テリーのターボ・トリップ」のキー（配信者・クリエイターの方）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      今は採用も外注もしていません。マーケティング、移植、QA のサービスも必要ありません。
     `,
     ko: `
-      지금은 (아직도!!!) 제 인생에서 가장 야심 찬 게임을 만들고 있어요. 줄여서 M.L.D.라고 해요 (정식 이름은 아니에요. 그건 아직 비밀). 상점 페이지도 아직 없어요. 첫인상이 끝내줬으면 하거든요.
+      메일은 영어나 네덜란드어로 써주세요 :D
       <br><br>
-      M.L.D.는 완전히 새로운 세계에서 펼쳐지지만, 여러모로 Wuppo의 정신을 이어받았어요. 모든 게 아주 잘 되어가고 있어요. 트레일러가 준비되면 훨씬 더 많은 소식을 전할게요.
+      <b>메일이 많아서 항상 답장을 드리지는 못하지만, 언젠가는 다 읽으려고 해요!</b>
+      <br><br>
+      버그 제보나 답변이 필요한 간단한 질문: <a href="https://discord.com/invite/jmR2j2d">snekflat 팬 Discord</a>에서 훨씬 쉽게 연락할 수 있어요.
+      <br><br>
+      타이니 테리의 터보 여행 키 (크리에이터): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
+      <br><br>
+      지금은 채용이나 외주 계획이 없고, 마케팅, 포팅, QA 서비스도 필요하지 않아요.
     `,
   },
 };

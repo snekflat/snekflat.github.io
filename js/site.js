@@ -35,14 +35,17 @@ function reachable(site) {                     // can this visitor load the site
 
 /* ---- Newsletter: Substack, or our own form in Chinese / when Substack fails - */
 async function showNewsletter(lang) {
-  const substack = document.getElementById('substack'), own = document.getElementById('own-newsletter');
-  const show = (works) => { substack.hidden = !works; own.hidden = works; };
+  const substacks = document.querySelectorAll('.substack'), own = document.querySelectorAll('.own-newsletter');
+  const show = (works) => { substacks.forEach((el) => { el.hidden = !works; }); own.forEach((el) => { el.hidden = works; }); };
   if (lang === 'zh' || location.protocol === 'file:') return show(false);     // Substack refuses pages opened from disk
 
-  const site = new URL(substack.dataset.src).origin;
-  if (checks[site] === undefined) { show(true); substack.style.visibility = 'hidden'; substack.src = substack.dataset.src; }
+  const site = new URL(substacks[0].dataset.src).origin;
+  if (checks[site] === undefined) {
+    show(true);
+    substacks.forEach((el) => { el.style.visibility = 'hidden'; el.src = el.dataset.src; });
+  }
   const works = await reachable(site);
-  substack.style.visibility = '';
+  substacks.forEach((el) => { el.style.visibility = ''; });
   if (document.documentElement.lang !== 'zh') show(works);
 }
 
@@ -116,6 +119,13 @@ document.querySelectorAll('[data-lang]').forEach((link) => {
   });
 });
 
+// The email icon at the top. A normal #contact link would go to the English page, because of the <base> in the others.
+document.querySelector('[href="#contact"]').addEventListener('click', (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;               // opens in a new tab or window
+  e.preventDefault();
+  document.getElementById('contact').scrollIntoView();
+});
+
 // The main page picks the language chosen before, or else that of the browser. /zh/, /ja/, ... are always in their own.
 function firstLanguage() {
   const page = document.documentElement.lang;
@@ -128,29 +138,30 @@ function firstLanguage() {
 setLanguage(firstLanguage());
 
 /* ---- Own newsletter form (Cloudflare Worker at /api/subscribe) ----------- */
-const form = document.getElementById('subscribe-form');
-const formMessage = document.getElementById('subscribe-message');
+document.querySelectorAll('.subscribe').forEach((form) => {
+  const formMessage = form.parentNode.querySelector('.subscribe-message');
 
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  formMessage.textContent = text('newsletter_sending');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    formMessage.textContent = text('newsletter_sending');
 
-  try {
-    const res = await fetch('/api/subscribe', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: form.email.value }),
-    });
-    const data = await res.json();
+    try {
+      const res = await fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: form.email.value }),
+      });
+      const data = await res.json();
 
-    if (data.success) {
-      formMessage.textContent = text('newsletter_success');
-      form.reset();
-    } else {
-      formMessage.textContent = text('newsletter_error') + (data.error ? ': ' + data.error : '');
+      if (data.success) {
+        formMessage.textContent = text('newsletter_success');
+        form.reset();
+      } else {
+        formMessage.textContent = text('newsletter_error') + (data.error ? ': ' + data.error : '');
+      }
+    } catch (err) {
+      formMessage.textContent = text('newsletter_error');
+      console.error(err);
     }
-  } catch (err) {
-    formMessage.textContent = text('newsletter_error');
-    console.error(err);
-  }
+  });
 });
