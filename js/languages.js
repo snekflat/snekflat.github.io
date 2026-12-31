@@ -513,66 +513,72 @@ const TEXT = {
     en: `
       <b>Due to email volume I can't always reply, but I try to read everything eventually!</b>
       <br><br>
-      Bug reports or other quick questions: I'm way easier to reach via the <a href="https://discord.com/invite/jmR2j2d">snekflat enthusiasts Discord</a>.
-      <br><br>
-      Tiny Terry's Turbo Trip keys (content creators): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
-      <br><br>
       I am currently not looking to hire or outsource, and I don't need marketing, porting or QA services.
+      <br><br>
+      <span class="contact-who">Bug reports & questions: I'm easier to reach via the</span>
+      <a class="contact-link" href="https://discord.com/invite/jmR2j2d"><img src="gfx/icon_discord.png" alt="">snekflat enthusiasts Discord</a>
+      <br>
+      Tiny Terry's Turbo Trip (content creators): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
     `,
     zh: `
       请用英语或荷兰语写邮件（用翻译软件也没问题！）:D
       <br><br>
       <b>邮件太多，没办法每封都回，但我会尽量慢慢看完！</b>
       <br><br>
-      Bug 反馈，或者其他小问题：在 <a href="https://discord.com/invite/jmR2j2d">snekflat 爱好者 Discord</a> 上找我要容易得多。
-      <br><br>
-      《瞎闹猎车手》激活码（内容创作者）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
-      <br><br>
       我目前不招人，也不找外包，不需要营销、移植或 QA 测试服务。
+      <br><br>
+      <span class="contact-who">Bug 反馈和问题：在这里更容易找到我</span>
+      <a class="contact-link" href="https://discord.com/invite/jmR2j2d"><img src="gfx/icon_discord.png" alt="">snekflat 爱好者 Discord</a>
+      <br>
+      《瞎闹猎车手》（内容创作者）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
     `,
     pt: `
       Por favor, escreva em inglês ou holandês (pode usar tradutor!) :D
       <br><br>
       <b>Recebo muitos e-mails e nem sempre consigo responder, mas tento ler tudo, mais cedo ou mais tarde!</b>
       <br><br>
-      Bugs ou outras perguntas rápidas: é bem mais fácil falar comigo no <a href="https://discord.com/invite/jmR2j2d">Discord dos entusiastas do snekflat</a>.
-      <br><br>
-      Keys de Tiny Terry's Turbo Trip (criadores de conteúdo): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
-      <br><br>
       No momento não estou contratando nem terceirizando, e não preciso de serviços de marketing, ports ou QA.
+      <br><br>
+      <span class="contact-who">Bugs e perguntas: é mais fácil falar comigo no</span>
+      <a class="contact-link" href="https://discord.com/invite/jmR2j2d"><img src="gfx/icon_discord.png" alt="">Discord dos entusiastas do snekflat</a>
+      <br>
+      Tiny Terry's Turbo Trip (criadores de conteúdo): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
     `,
     es: `
       Por favor, escribe en inglés o neerlandés (¡puedes usar un traductor!) :D
       <br><br>
       <b>Recibo muchos correos y no siempre puedo responder, ¡pero intento leerlo todo tarde o temprano!</b>
       <br><br>
-      Bugs u otras preguntas rápidas: es mucho más fácil encontrarme en el <a href="https://discord.com/invite/jmR2j2d">Discord de entusiastas de snekflat</a>.
-      <br><br>
-      Claves de Tiny Terry's Turbo Trip (creadores de contenido): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
-      <br><br>
       Ahora mismo no busco contratar ni externalizar, y no necesito servicios de marketing, ports ni QA.
+      <br><br>
+      <span class="contact-who">Bugs y preguntas: es más fácil encontrarme en el</span>
+      <a class="contact-link" href="https://discord.com/invite/jmR2j2d"><img src="gfx/icon_discord.png" alt="">Discord de entusiastas de snekflat</a>
+      <br>
+      Tiny Terry's Turbo Trip (creadores de contenido): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
     `,
     ja: `
       メールは英語かオランダ語でお願いします（翻訳ツールでも大丈夫！）:D
       <br><br>
       <b>メールが多くてお返事できないこともありますが、いつかは全部読むようにしています！</b>
       <br><br>
-      バグ報告や、ちょっとした質問：<a href="https://discord.com/invite/jmR2j2d">snekflat ファンの Discord</a> のほうがずっとつかまりやすいです。
-      <br><br>
-      「タイニー・テリーのターボ・トリップ」のキー（配信者・クリエイターの方）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
-      <br><br>
       今は採用も外注もしていません。マーケティング、移植、QA のサービスも必要ありません。
+      <br><br>
+      <span class="contact-who">バグ報告や質問：こちらのほうがつかまりやすいです</span>
+      <a class="contact-link" href="https://discord.com/invite/jmR2j2d"><img src="gfx/icon_discord.png" alt="">snekflat ファンの Discord</a>
+      <br>
+      「タイニー・テリーのターボ・トリップ」（配信者・クリエイターの方）：<a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
     `,
     ko: `
       메일은 영어나 네덜란드어로 써주세요 (번역기 써도 괜찮아요!) :D
       <br><br>
       <b>메일이 많아서 항상 답장을 드리지는 못하지만, 언젠가는 다 읽으려고 해요!</b>
       <br><br>
-      버그 제보나 간단한 질문: <a href="https://discord.com/invite/jmR2j2d">snekflat 팬 Discord</a>에서 훨씬 쉽게 연락할 수 있어요.
-      <br><br>
-      타이니 테리의 터보 여행 키 (크리에이터): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
-      <br><br>
       지금은 채용이나 외주 계획이 없고, 마케팅, 포팅, QA 서비스도 필요하지 않아요.
+      <br><br>
+      <span class="contact-who">버그 제보 및 질문: 여기서 더 쉽게 연락할 수 있어요</span>
+      <a class="contact-link" href="https://discord.com/invite/jmR2j2d"><img src="gfx/icon_discord.png" alt="">snekflat 팬 Discord</a>
+      <br>
+      타이니 테리의 터보 여행 (크리에이터): <a href="mailto:pr@superraregames.com">pr@superraregames.com</a>
     `,
   },
 };
